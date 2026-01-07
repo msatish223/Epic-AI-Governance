@@ -1,0 +1,14 @@
+# Tells Seismometer which columns represent what in your data
+data_usage:
+  entity_id: patient_id        # Unique identifier for the person
+  context_id: encounter_id     # Unique identifier for the hospital visit
+  primary_output: model_score  # The 0.0 to 1.0 risk score from your AI
+  primary_target: sepsis_event # The 'Ground Truth' (1 for Sepsis, 0 for None)
+  predict_time: prediction_time # When the AI made the prediction
+
+# Define which cohorts (groups) you want to score for bias/fairness
+cohorts:
+  - source: age_group
+    display_name: Age Group
+  - source: gender
+    display_name: Gender

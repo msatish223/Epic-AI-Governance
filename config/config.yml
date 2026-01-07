@@ -1,0 +1,7 @@
+# Global settings for the evaluation tool
+other_info:
+  usage_config: "usage_config.yml"
+  template: "binary"           # Used for binary classifiers like Sepsis
+  info_dir: "reports/evaluation"
+  data_dir: "data/synthetic"   # Where your SDV data will live
+  prediction_path: "synthetic_sepsis_data.parquet"
